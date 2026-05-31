@@ -1,0 +1,57 @@
+1. Why java programming language is a platform independent programming language 
+
+     - Java code can run on any operating system that has a Java Virtual Machine (JVM) 
+     so thats why its called independent programming langauage.
+
+
+2. What do you mean by platform
+
+    - A platform is a enivornment Where a program runs it usually includes Operating system and Hardware
+      For example OS such as Windows, MacOS, Linux
+      For example Hardware : Such as the computer's processor (AMD, INTEL, NVIDEA etc..)
+
+3. What is the diffrence compiler and interpreter
+  
+    - These both compiler and interpreter are used to translate the program into form that computer can 
+      understand, But they work diffrently
+
+      1. Compiler translates the entire program at once but interpreter tanslates only one line at once 
+      2. Compiler Execution is generally faster as compared to interpreter 
+      3. in compiler errors are shown after compilation, in interpreter errors are shown line by line 
+        during execution
+
+    compiler example    : c, c++
+    interpreter exapmle : Python, JavaScript
+
+    But java combines featues of both compiler and an interpreter
+
+4. What is JIT compiler. How it differs from other compilers
+
+     - JIT is a just in time compiler is a compiler used by the Java Virtual Machine to improve the speed 
+       of Java programs
+
+       Other Compilers                       JIT compiler
+
+       1. Compiles before the program        1. Compiles during the program execution
+       runs
+       2. Produces machine code ahead        2. Produces machine code on demand 
+       of time
+       3. Compilation happens once           3. Compilation Happens at runtime
+       4. Ex: c/c++ compiler                 4. Ex: JVM JIT Compiler
+
+5. Diffrent Editions in java 
+
+      - Java has several editions designed for diffrent type of applications
+
+      1. Java SE (Standard edition) : used for Desktop application and core java programming
+      2. Java EE / Jakrata EE (Enterprice edition) : Used for large scale web and enterprice application
+      3. Java Me (Micro edition) : Designed for small devices with limited resources
+      4. Java card : Used for smart cards and secured devices such as SIM cards and banking cards
+
+6. Diffrentiate Heap memory and Stack memory
+
+     -1. Heap memory stores objects and instane variables, stack memory stores a local variables and method calls
+      2. in heap memory objects are created using new and in stack memory, memory allocation is automatic
+      3. heap memory is slightly slower access compared to stack memory
+      4. Heap memory size is usually large and stak memory size is usually smaller
+      5. in stack memory each thread has its own stack, heap is shared among all threads.
